@@ -1,5 +1,7 @@
 # Hospital Readmission Prediction MLOps Capstone
 
+[![ci](https://github.com/asiddiqha/hospital-readmission-mlops/actions/workflows/ci.yml/badge.svg)](https://github.com/asiddiqha/hospital-readmission-mlops/actions/workflows/ci.yml)
+
 A reproducible end-to-end workflow for 30-day readmission prediction on the Diabetes 130-US Hospitals dataset.
 
 ## Run locally
