@@ -1,0 +1,3 @@
+# Front end only (the API, Docker image and CI use requirements.txt)
+streamlit==1.68.0
+requests==2.32.5
